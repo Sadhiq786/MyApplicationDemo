@@ -40,14 +40,17 @@ function App() {
   };
 
   return (
-    <div className="flex h-screen bg-gray-50">
-      <Sidebar currentView={currentView} onViewChange={setCurrentView} />
-      <div className="flex-1 flex flex-col overflow-hidden">
-        <Header />
-        <main className="flex-1 overflow-y-auto">
-          {renderView()}
-        </main>
-      </div>
+    // <div className="flex h-screen bg-gray-50">
+    //   <Sidebar currentView={currentView} onViewChange={setCurrentView} />
+    //   <div className="flex-1 flex flex-col overflow-hidden">
+    //     <Header />
+    //     <main className="flex-1 overflow-y-auto">
+    //       {renderView()}
+    //     </main>
+    //   </div>
+    // </div>
+    <div>
+          <h2>Hello, This is Kishore</h2>
     </div>
   );
 }
