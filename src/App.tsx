@@ -62,6 +62,8 @@ function App() {
           <h2></h2>
 
           <p>Hello</p>
+
+          <p>Hi</p>
     </div>
   );
 }
