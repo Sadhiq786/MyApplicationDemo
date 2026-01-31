@@ -50,7 +50,7 @@ function App() {
     //   </div>
     // </div>
     <div>
-          <h2>Hello, This is Kishore</h2>
+          <h2>Hello, This is Shaik Sadhiq</h2>
     </div>
   );
 }
